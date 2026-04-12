@@ -1,0 +1,100 @@
+.banner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100dvh;
+  background-image: url("../../public/banner-home.png");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-color: #F9DB79;
+  background-attachment: fixed;
+}
+
+.bloco_home{
+  box-sizing: content-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%;
+  height: 455px;
+  /* border: 2px red solid; */
+}
+.bloco_home h2{
+  font-size: 36px;
+}
+.bloco_home span{
+  font-size: 20px;
+}
+.bloco_home p{
+  font-size: 16px;
+}
+.bloco_home:nth-child(odd){
+  flex-direction: row-reverse;
+}
+.bloco_home img{
+  width: 50%;
+  height: 100%;
+  /* border: 2px rgb(0, 238, 255) solid; */
+  object-fit: cover;
+}
+.bloco_home div{
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 50px;
+  gap: 20px;
+  /* border: 2px rgb(0, 0, 0) solid; */
+}
+
+@media (max-width: 768px) {
+  .bloco_home{
+    flex-direction: column;
+    box-sizing: border-box;
+    height: auto;
+  }
+  .bloco_home h2{
+    font-size: 28px;
+  }
+  .bloco_home span{
+    font-size: 18px;
+  }
+  .bloco_home p{
+    font-size: 16px;
+  }
+    .bloco_home:nth-child(odd){
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    }
+    .bloco_home img, .bloco_home div{
+      width: 100%;
+      height: 455px;
+    }
+    .bloco_home img{
+    object-fit: cover;
+    /* height: 455px; */
+    /* height: 200px; */
+    height: auto;
+    
+    }
+    .banner h1{
+      font-size: 60px;
+    }
+}
+@media (max-width: 460px) {
+  .banner{
+    background-attachment: scroll;
+    background-position: center;
+  }
+  .main{
+  padding-top: 145px;
+}
+}
+
+@media (max-width: 375px) {
+  .banner h1{
+    font-size: 30px;
+  }
+}

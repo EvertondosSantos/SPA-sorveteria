@@ -1,0 +1,70 @@
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100dvh;
+    background-image: url("../../../public/banner-sabores.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-color: #F9DB79;
+    background-attachment: fixed;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px 20px;
+}
+
+.titulo_galeria{
+    font-size: 32px;
+    text-align: center;
+}
+
+.galeria{
+    /* border: 2px solid lightgreen; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1024px;
+}
+.galeria img{
+    width: 280px;
+    object-fit: contain;
+    /* border: rgb(0, 38, 255) 1px solid; */
+    height: 250px;
+}
+.galeria div{
+    box-shadow: 2px 2px 15px 2px #d9dde1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    width: 300px;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .banner h1{
+        font-size: 72px;
+    }
+    .main{
+        padding: 80px 0px;
+    }
+    .galeria{
+        /* border: red 2px solid; */
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .galeria div{
+        width: 100%;
+    }
+}

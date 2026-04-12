@@ -1,0 +1,39 @@
+.header {
+    position: fixed;
+    width: 100%;
+    padding: 0px 20px;
+    background-color: #F9DB79;
+}
+.header div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.figure{
+    height: 100px;
+}
+.header img{
+    width: 100px;
+    height: 100px;
+}
+.header nav{
+    display: flex;
+    gap: 40px;
+    padding: 20px 0;
+}
+.header nav a{
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+}
+
+@media (max-width: 460px) {
+    .header div{
+        flex-direction: column;
+    }
+    .header nav{
+        padding: 10px;
+    }
+}
